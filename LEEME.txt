@@ -1,0 +1,14 @@
+PUAM - APRENDEMOS TECNOLOGIA 2027
+Docente: Juan Manuel Luján Soto. Programa Universitario Aprendizajes Mayores, UNMdP.
+
+El Excel contiene TRES series diferentes de 17 clases: smartphone (fila 3), redes sociales (fila 5) e inteligencia artificial (fila 7). Esta PWA incluye las 51 fichas, separadas en tres talleres.
+
+WINDOWS 11
+1. Descomprimir ZIP. 2. Abrir carpeta. 3. En barra de direcciones escribir cmd. 4. Ejecutar: py -m http.server 8000. 5. Abrir http://localhost:8000 en Edge o Chrome.
+
+ANDROID
+Publicar los archivos en un hosting HTTPS como GitHub Pages; abrir la dirección en Chrome Android y seleccionar Instalar aplicación. No basta con copiar el ZIP al teléfono.
+
+Los enlaces de video son búsquedas sugeridas, no videos individuales verificados. Las lecturas se enlazan a sitios oficiales o educativos que pueden contener contenidos avanzados. Revisar y seleccionar previamente. Los apuntes y progreso se guardan localmente por navegador, sin sincronización. La aplicación puede almacenar su interfaz para uso sin conexión, pero los recursos externos requieren Internet.
+
+No ingresar contraseñas, información bancaria ni datos personales sensibles en ejercicios. No usar cuentas reales para demostraciones públicas.
